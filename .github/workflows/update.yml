@@ -1,0 +1,36 @@
+name: Update Filters
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: 0 */8 * * *
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate filters
+        run: python generate.py
+
+      - name: Commit changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update filters $(date -u +%Y%m%d%H%M)"
+          file_pattern: |
+            dist/*.txt
+            rules/white.txt
+            rules/china.txt
