@@ -14,25 +14,12 @@
 
 ## 订阅链接
 
-| 规则 | 说明 | 原始链接 | 加速链接 |
-|:-|:-|:-|:-|
-| 完整版 | AdGuard / AdGuard Home / AdGuard DNS，全量域名 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) |
-| Lite 版 | 仅国内域名，体积更小 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) |
+| 规则 | 说明 | 原始链接 | 加速链接 | yaml | mrs |
+|:-|:-|:-|:-|:-|:-|
+| 完整版 | AdGuard / AdGuard Home / AdGuard DNS，全量域名 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [yaml](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-clash.yaml) | [mrs](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.mrs) |
+| Lite 版 | 仅国内域名，体积更小 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [yaml](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite-clash.yaml) | [mrs](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.mrs) |
 
-在 AdGuard 中的添加方式：**设置 → 广告拦截 → 自定义过滤规则 → 添加订阅**，粘贴上方链接即可。
-
-## Clash / Mihomo 规则集
-
-提供 Clash rule-set 格式（`.yaml` 源码与 `.mrs` 二进制），适用于 **Mihomo / Clash.Meta**。
-
-| 规则 | 说明 | 原始链接 |
-|:-|:-|:-|
-| 完整版 .mrs | 全量域名，二进制规则集 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.mrs) |
-| Lite 版 .mrs | 仅国内域名，二进制规则集 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.mrs) |
-| 完整版 .yaml | 全量域名，rule-set 源码 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-clash.yaml) |
-| Lite 版 .yaml | 仅国内域名，rule-set 源码 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite-clash.yaml) |
-
-在 Mihomo 配置中通过 `rule_providers` 引用，类型选 `http`、格式选 `mrs`，填入上方 `.mrs` 链接即可。
+在 AdGuard 中的添加方式：**设置 → 广告拦截 → 自定义过滤规则 → 添加订阅**，粘贴上方链接即可。Mihomo / Clash.Meta 用户使用 `.mrs` 链接，在 `rule_providers` 中类型选 `http`、格式选 `mrs`。
 
 ## 上游规则源
 
