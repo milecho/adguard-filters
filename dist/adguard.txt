@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuard Home、AdGuard DNS 的去广告合并规则，定时更新。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、blackmatrix7 AdvertisingLite、anti-AD for AdGuard、OISD Big (domainswild)。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt
-! Version: 20261220093924
-! Last modified: 2026/12/20 09:39:24
-! Blocked domains: 447297
+! Version: 20261220102725
+! Last modified: 2026/12/20 10:27:25
+! Blocked domains: 447309
 ! Unblocked domains: 4069
 !
 ||0--d.com^
@@ -57913,6 +57913,7 @@
 ||beltrionix.net^
 ||beltrizefinance.com^
 ||beltvanvornix.net^
+||beluckiarnica.cyou^
 ||beludicolor.com^
 ||belufao.com^
 ||belufao.lovable.app^
@@ -133286,6 +133287,7 @@
 ||fbw777.com^
 ||fbwand.com^
 ||fbwbtkrc.club.messcut.com^
+||fbwemhxruwmkf.space^
 ||fbxnqsviqujxv.com^
 ||fbycnk.chiaki.vn^
 ||fbyewwljwllgu.space^
@@ -184208,6 +184210,7 @@
 ||ivdguf.elephorm.com^
 ||ivdjs.com^
 ||ivdmlqrb.shop^
+||ivdrvoxvmivoc.space^
 ||ivdtc.lgbeauty.com^
 ||ivdtruneda.com^
 ||ivduno.shop^
@@ -187698,6 +187701,7 @@
 ||jmfbfjcsyqqth.online^
 ||jmfgxq.vitalsleep.com^
 ||jmfjw.paige.com^
+||jmforfxoetndf.online^
 ||jmfpb.barefaced.com^
 ||jmfpr.villalavalencia.com^
 ||jmfpvytgjzdba.site^
@@ -193861,6 +193865,7 @@
 ||kind-meitner-91e0a2.netlify.com^
 ||kind.chasingyourdreamradio.com^
 ||kindads.com^
+||kindalschmoerackman.cyou^
 ||kindalslokingedgers.qpon^
 ||kindasingle.com^
 ||kindehhrgarten.info^
@@ -206489,6 +206494,7 @@
 ||lnxlcpzaos.data.adobedc.net^
 ||lnxmnt.com^
 ||lnxsrmsebsd.com^
+||lnxxobphkdopx.space^
 ||lnyhnpwjviyn.com^
 ||lnymd.com^
 ||lnypwfysaabhw.online^
@@ -221855,6 +221861,7 @@
 ||managpoztaopl.edgeone.dev^
 ||manags.twilightparadox.com^
 ||managwebappasn902yhoisdg3sdg.briskibusiness.com^
+||manaismespave.rest^
 ||manakinaverah.com^
 ||manalyticshub.com^
 ||manamoment.com^
@@ -241228,6 +241235,7 @@
 ||mlfyllnkqsizp.website^
 ||mlfzxpeyfebpw.space^
 ||mlgec.lexingtonaddictioncenter.com^
+||mlgqnqkpvcobf.website^
 ||mlgrrqymdsyk.com^
 ||mlgtlxyicweqn.com^
 ||mlgubn.autouncle.de^
@@ -257149,6 +257157,7 @@
 ||nsxrfh.icu^
 ||nsxsm.trimrx.com^
 ||nsxtob.cn^
+||nsymbxmmufcpm.online^
 ||nsymthrwt.com^
 ||nsyxaayyuqkov.site^
 ||nszmz.com^
@@ -306214,6 +306223,7 @@
 ||ruttientindung-nextpay.com^
 ||ruttientindung-payonline.com^
 ||ruttilyfoxfeet.com^
+||ruttilymafic.click^
 ||ruttindungpos.com^
 ||rutvind.com^
 ||rutvitrasaumomo.com^
@@ -314489,6 +314499,7 @@
 ||semaxin.pl^
 ||semayatumbuhraya.net^
 ||semblehooping.com^
+||semblereckon.rest^
 ||sembrador.net^
 ||semec.ru^
 ||semeiviril.casa^
@@ -330448,6 +330459,7 @@
 ||siyahincimesrubat.com^
 ||siym.x1g4z6.cn^
 ||siyuanmall.com^
+||siyysyqdhzong.website^
 ||siz.sizwater.com^
 ||siz3wxt8p.shop^
 ||sizablehazers.com^
@@ -387276,6 +387288,7 @@
 ||tobias-leben.de^
 ||tobiasrethaber.com^
 ||tobidad.com^
+||tobjobbnmi.icu^
 ||toblog.snssdk.com^
 ||toboads.com^
 ||tobscasino.fr^
@@ -399066,7 +399079,6 @@
 ||truly5-illum34.cfd^
 ||truly5-in0.cfd^
 ||truly5-laboriosam63.cfd^
-||truly5-laborum72.cfd^
 ||truly5-minima57.cfd^
 ||truly5-mollitia20.cfd^
 ||truly5-nam54.cfd^

@@ -239,6 +239,26 @@ def write_rule_file(path, title, desc, block_list, unblock_list, source_names):
     log("写出 %s：拦截 %d，放行 %d" % (path, len(block_list), len(unblock_list)))
 
 
+def write_clash_yaml(path, title, block_list, source_names):
+    """输出 Clash/Mihomo rule-set YAML（domain 类型），供 mihomo 转换为 .mrs。"""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tz = timezone(timedelta(hours=8))
+    now = datetime.now(tz)
+    timestr = now.strftime("%Y/%m/%d %H:%M:%S")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("#Title: %s\n" % title)
+        f.write("#--------------------------------------\n")
+        f.write("#Total lines: %d\n" % len(block_list))
+        f.write("#Update time: %s UTC+8\n" % timestr)
+        f.write("#Homepage: %s\n" % HOMEPAGE)
+        f.write("#License: https://github.com/milecho/adguard-filters/blob/main/LICENSE\n")
+        f.write("\n")
+        f.write("payload:\n")
+        for d in block_list:
+            f.write("  - '%s'\n" % d)
+    log("写出 %s：%d 条域名" % (path, len(block_list)))
+
+
 def main():
     with open(SOURCES_FILE, encoding="utf-8") as f:
         cfg = json.load(f)
@@ -304,6 +324,16 @@ def main():
         "AdGuard Filters Lite",
         "适用于 AdGuard、AdGuard Home、AdGuard DNS 的去广告合并规则（Lite 版仅拦截国内域名），定时更新。规则源：%s。" % source_names,
         block_lite, unblock_lite, source_names,
+    )
+
+    # Clash/Mihomo rule-set YAML（供工作流转换为 .mrs）
+    write_clash_yaml(
+        os.path.join(OUT_DIR, "adguard-clash.yaml"),
+        "AdGuard Filters", block_list, source_names,
+    )
+    write_clash_yaml(
+        os.path.join(OUT_DIR, "adguard-lite-clash.yaml"),
+        "AdGuard Filters Lite", block_lite, source_names,
     )
 
     log("\n完成：完整版 %d 条 / Lite 版 %d 条；国内域名清单 %d 条；白名单 %d 条。" %

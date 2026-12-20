@@ -7,6 +7,7 @@ on:
 
 env:
   TZ: Asia/Shanghai
+  MIHOMO_VERSION: v1.19.35
 
 jobs:
   update:
@@ -28,11 +29,24 @@ jobs:
           python generate.py
           echo "COMMIT_TIME=$(date -u +%Y%m%d%H%M)" >> $GITHUB_ENV
 
+      - name: Convert rule-set YAML to .mrs
+        run: |
+          curl -fsSL --retry 3 -o mihomo.gz \
+            "https://github.com/MetaCubeX/mihomo/releases/download/${MIHOMO_VERSION}/mihomo-linux-amd64-compatible-${MIHOMO_VERSION}.gz"
+          gzip -d mihomo.gz
+          chmod +x mihomo
+          ./mihomo convert-ruleset domain yaml dist/adguard-clash.yaml dist/adguard.mrs
+          ./mihomo convert-ruleset domain yaml dist/adguard-lite-clash.yaml dist/adguard-lite.mrs
+          rm -f mihomo
+          ls -lh dist/*.mrs
+
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update filters ${{ env.COMMIT_TIME }}"
           file_pattern: |
             dist/*.txt
+            dist/*.yaml
+            dist/*.mrs
             rules/white.txt
             rules/china.txt
