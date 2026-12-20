@@ -47,9 +47,14 @@
 | OISD Big (domainswild) | dns | [链接](https://big.oisd.nl/domainswild) |
 
 
-## 参考与致谢
+## 外部资源
 
-- 布局与合并逻辑参考 [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters)
-- 订阅方案参考 [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)
-- 补充规则源来自 [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
-- 白名单与国内域名清单参考 217heidai/adblockfilters 的公开数据
+项目中资源来自互联网上其他开源项目（具体以各上游源的说明为准），这里主要进行一些整合和备份。对于此类资源，无法对使用过程中出现的任何问题进行解答，您需要联系原作者。
+
+地址：各上游源原始链接见上文「上游规则源」表格，机器可读清单见 [`sources.json`](sources.json)。
+
+## 感谢
+
+以下排名不分先后
+
+[@217heidai](https://github.com/217heidai) [@TG-Twilight](https://github.com/TG-Twilight) [@blackmatrix7](https://github.com/blackmatrix7) [@AdguardTeam](https://github.com/AdguardTeam) [@Cats-Team](https://github.com/Cats-Team) [@cjx82630](https://github.com/cjx82630) [@damengzhu](https://github.com/damengzhu) [@hagezi](https://github.com/hagezi) [@sjhgvr](https://github.com/sjhgvr) [@StevenBlack](https://github.com/StevenBlack)
