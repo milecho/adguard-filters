@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuard Home、AdGuard DNS 的去广告合并规则，定时更新。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、blackmatrix7 AdvertisingLite。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt
-! Version: 20261220082436
-! Last modified: 2026/12/20 08:24:36
-! Blocked domains: 349721
+! Version: 20261220093046
+! Last modified: 2026/12/20 09:30:46
+! Blocked domains: 349745
 ! Unblocked domains: 4034
 !
 ||0--d.com^
@@ -5461,6 +5461,7 @@
 ||5eyal1g5a9.com^
 ||5eyz.flzee.com^
 ||5ez.tymukefy35pel5bwi6eb.cyou^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5f5afb50fa.com^
 ||5f6dmzflgqso.com^
@@ -72753,6 +72754,7 @@
 ||cresciwolte.shop^
 ||cresfpho2ntesepapillo3.com^
 ||cressbank.com^
+||cresseddawdles.cfd^
 ||crest-sharemontary.com^
 ||cresta-ahorranza.net^
 ||cresta-ahorranza.pro^
@@ -92964,6 +92966,7 @@
 ||dwnvszr.bond^
 ||dwnxvqyxjdhqu.site^
 ||dwpcfzrjds.com^
+||dwpfxbxdyohou.site^
 ||dwphonetest.com^
 ||dwrlwx.polo-motorrad.de^
 ||dwrrqhunnrdka.website^
@@ -93916,6 +93919,7 @@
 ||e7a5b5e6-9c27-42ce-ad41-71c0dd885339.random.velpa.pl^
 ||e7cb2d86b68099f16.com^
 ||e7cod.com^
+||e7d104c4f5.com^
 ||e7d6055ce047.godaddysites.com^
 ||e7e776c1a8bf677.com^
 ||e7is2u38.top^
@@ -106281,6 +106285,7 @@
 ||fiinvesok.vip^
 ||fiipzajtyukas.website^
 ||fiizbmjzykchn.website^
+||fijgrian.in^
 ||fiji-casino.fr^
 ||fijicasino-fr.fr^
 ||fijipic.xyz^
@@ -133875,6 +133880,7 @@
 ||hr411.adpinfo.com^
 ||hr44.com^
 ||hr682.com^
+||hr9ybtxgwv.com^
 ||hra.am^
 ||hra.nyp.org^
 ||hraayzvvjlead.site^
@@ -143811,6 +143817,7 @@
 ||israelmybeloved.com^
 ||isralink.net^
 ||isrecblqmlzi.com^
+||isrh8hj675.com^
 ||isrqowalzkdzf.site^
 ||isrug.dermstreet.com^
 ||isrv07.com^
@@ -152313,6 +152320,7 @@
 ||klkmiwbofjnbr.site^
 ||klkqd.vitesseworldwide.com^
 ||klktmc.parler.co.jp^
+||klkuhicisuyfy.online^
 ||klkus.xyz^
 ||kllbu.babyletto.com^
 ||klldabck.com^
@@ -170893,6 +170901,7 @@
 ||lu.hymenicshi.qpon^
 ||lu.sogou.com^
 ||lu.sogoucdn.com^
+||lu4nr5n7hvwtpbwv7le1u.cfd^
 ||lu8ssjrpvp.data.adobedc.net^
 ||luagrcmjnovjp.com^
 ||luapqy.guessbrasil.com.br^
@@ -182499,6 +182508,7 @@
 ||mcvqa.100ways.com^
 ||mcwjomx.com^
 ||mcxihs.owme.com.br^
+||mcycanelefcxb.online^
 ||mcymghkpdhqmk.website^
 ||mczbf.com^
 ||mczemvlzkndplq.com^
@@ -191257,6 +191267,7 @@
 ||mlntracker.com^
 ||mlnw.oorlogsmuseum.nl^
 ||mlnxslqeaiano.online^
+||mlnznkfputwiw.site^
 ||mlobnfdaobxja.site^
 ||mlobzaakifapu.website^
 ||mloda-cera.pl^
@@ -192011,6 +192022,7 @@
 ||modelsgonebad.com^
 ||modelxrherplex.co.uk^
 ||modelxrherplex.live^
+||modemsiftinglung.cyou^
 ||modena-apexgpt-ia.com^
 ||modena-apexgpt.net^
 ||modenaapex-gpt.com^
@@ -197082,6 +197094,7 @@
 ||naunie2ai4.data.adobedc.net^
 ||naupsithizeekee.com^
 ||nauseamouths.com^
+||nauseated06.com^
 ||nauseousemerge.com^
 ||nauseousrocketjosephine.com^
 ||nausitygrimly.com^
@@ -200108,6 +200121,7 @@
 ||nkdfuveaxnmnt.space^
 ||nkdna.hightailhikes.com^
 ||nkdyzf.com^
+||nke9hg1lkr9ye9jec.rest^
 ||nkeo.top^
 ||nkfaycyauxngc.space^
 ||nkfkaznjegwbr.online^
@@ -204700,6 +204714,7 @@
 ||ogfna.net^
 ||oggifinogi.com^
 ||oggqq.deposhotlawsuit.com^
+||oghamicbrierynongrey.cfd^
 ||oghamscurfew.cfd^
 ||oghfgyoqzguvq.space^
 ||oghqvffmnt.com^
@@ -209488,6 +209503,7 @@
 ||oxo.jilinfurong.com^
 ||oxocbg.sarokas.fi^
 ||oxoiqkiisfild.site^
+||oxpbcejduakeh.site^
 ||oxpvwliy.com^
 ||oxqq.pandasuite.io^
 ||oxrbqlmvlynmu.website^
@@ -209680,6 +209696,7 @@
 ||ozotypealisp.com^
 ||ozovj.thelighttherapyinstitute.com^
 ||ozpcyftgmeetf.website^
+||ozpefbvrjuxzd.site^
 ||ozpflhpfhkvgt.space^
 ||ozpifymthfser.space^
 ||ozpnmwkzyvazx.store^
@@ -221202,6 +221219,7 @@
 ||procurement.cipscomms.org^
 ||procuritage.com^
 ||procuritage.digital^
+||procyonvitrean.click^
 ||prod-adops-proxy.dnitv.net^
 ||prod-analytics.fallback.familyisland.games^
 ||prod-analytics.familyisland.games^
@@ -254168,6 +254186,7 @@
 ||shealapish.com^
 ||shealsunrow.com^
 ||shealth-analytics-api.samsunghealth.com^
+||sheaqdbijtun.in^
 ||sheareasygoingcommerce.com^
 ||sheargovernor.com^
 ||sheba.dhakapharmachy.com^
@@ -301158,6 +301177,7 @@
 ||tholoslobed.com^
 ||thomagejut.site^
 ||thomanvarisse.com^
+||thomasabemired.com^
 ||thomasalthoughhear.com^
 ||thomasmore.fr^
 ||thomastorch.com^
@@ -304177,6 +304197,7 @@
 ||torengroeivonk.digital^
 ||torengroeivonk.live^
 ||torenvermogelaat-be.pro^
+||toreszoilean.cyou^
 ||toreuxdvnuauu.online^
 ||torgatedga35slsu.onion.pet^
 ||torgdom.biz^
@@ -315519,6 +315540,7 @@
 ||twifoilnewsboycandiot.qpon^
 ||twigcrucialpal.com^
 ||twiggedgipsy.cyou^
+||twiggerisling.cfd^
 ||twigwisp.com^
 ||twilightinspiredglands.com^
 ||twilightnoodlecrest.xyz^
@@ -324281,6 +324303,7 @@
 ||vf5yb4.cn^
 ||vf7.soundsecureredir.com^
 ||vf89krpvny7zmnbt384621.cyou^
+||vfadnduognhzg.website^
 ||vfamnpvtqmhpw.site^
 ||vfastdownload.com^
 ||vfazqt.smallable.com^
@@ -338970,6 +338993,7 @@
 ||xdjefibopixf.com^
 ||xdjrubbfsyrzq.site^
 ||xdkje.com^
+||xdklsrkyciave.site^
 ||xdkwsh.farmacialoreto.it^
 ||xdlbfzopnshaa.site^
 ||xdlipr.icu^
