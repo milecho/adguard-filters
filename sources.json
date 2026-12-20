@@ -1,0 +1,100 @@
+{
+  "sources": [
+    {
+      "name": "AdGuard Base filter",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
+      "homepage": "https://github.com/AdguardTeam/FiltersRegistry"
+    },
+    {
+      "name": "AdGuard Chinese filter",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
+      "homepage": "https://github.com/AdguardTeam/FiltersRegistry"
+    },
+    {
+      "name": "AdGuard Mobile Ads filter",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters"
+    },
+    {
+      "name": "AdGuard DNS filter",
+      "type": "dns",
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter"
+    },
+    {
+      "name": "AdRules DNS List",
+      "type": "dns",
+      "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
+      "homepage": "https://github.com/Cats-Team/AdRules"
+    },
+    {
+      "name": "CJX's Annoyance List",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
+      "homepage": "https://github.com/cjx82630/cjxlist"
+    },
+    {
+      "name": "EasyList",
+      "type": "filter",
+      "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
+      "homepage": "https://easylist.adblockplus.org/"
+    },
+    {
+      "name": "EasyList China",
+      "type": "filter",
+      "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
+      "homepage": "https://easylist.adblockplus.org/"
+    },
+    {
+      "name": "EasyPrivacy",
+      "type": "filter",
+      "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
+      "homepage": "https://easylist.adblockplus.org/"
+    },
+    {
+      "name": "jiekouAD",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
+      "homepage": "https://github.com/damengzhu/banad"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "type": "dns",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
+      "homepage": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule"
+    },
+    {
+      "name": "DNS-Blocklists PRO mini",
+      "type": "dns",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
+      "homepage": "https://github.com/hagezi/dns-blocklists"
+    },
+    {
+      "name": "OISD Basic",
+      "type": "dns",
+      "url": "https://abp.oisd.nl/basic/",
+      "homepage": "https://oisd.nl/"
+    },
+    {
+      "name": "StevenBlack hosts",
+      "type": "host",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "homepage": "https://github.com/StevenBlack/hosts"
+    },
+    {
+      "name": "Pollock hosts",
+      "type": "host",
+      "url": "https://someonewhocares.org/hosts/hosts",
+      "homepage": "https://someonewhocares.org/hosts/"
+    },
+    {
+      "name": "blackmatrix7 AdvertisingLite",
+      "type": "filter",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt",
+      "homepage": "https://github.com/blackmatrix7/ios_rule_script"
+    }
+  ]
+}
