@@ -23,7 +23,7 @@
 
 ## 上游规则源
 
-感谢各位广告过滤规则维护者的辛苦付出。本项目引用以下仍活跃维护的源：
+感谢各位大佬广告过滤规则维护者的辛苦付出。项目中资源来自互联网上其他开源项目（具体以不同目录的说明为准），这里主要进行一些整合和备份。对于此类资源，无法对使用过程中出现的任何问题进行解答，您需要联系原作者。
 
 | 规则 | 类型 | 原始链接 |
 |:-|:-|:-|
@@ -46,31 +46,6 @@
 | anti-AD for AdGuard | filter | [链接](https://anti-ad.net/adguard.txt) |
 | OISD Big (domainswild) | dns | [链接](https://big.oisd.nl/domainswild) |
 
-完整机器可读清单见 [`sources.json`](sources.json)。
-
-## 目录结构
-
-```
-.
-├── generate.py          # 生成脚本（纯 Python 标准库）
-├── sources.json         # 上游规则源清单
-├── rules/
-│   ├── white.txt        # 白名单（误杀放行）
-│   └── china.txt        # 国内域名清单（用于 Lite 版判定）
-├── dist/
-│   ├── adguard.txt      # 完整版规则
-│   └── adguard-lite.txt # Lite 版规则
-└── .github/workflows/
-    └── update.yml       # 定时更新工作流
-```
-
-## 本地生成
-
-```bash
-python generate.py
-```
-
-无需安装第三方依赖。
 
 ## 参考与致谢
 
