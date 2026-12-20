@@ -24,12 +24,14 @@ jobs:
           python-version: '3.11'
 
       - name: Generate filters
-        run: python generate.py
+        run: |
+          python generate.py
+          echo "COMMIT_TIME=$(date -u +%Y%m%d%H%M)" >> $GITHUB_ENV
 
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update filters $(date -u +%Y%m%d%H%M)"
+          commit_message: "Update filters ${{ env.COMMIT_TIME }}"
           file_pattern: |
             dist/*.txt
             rules/white.txt
