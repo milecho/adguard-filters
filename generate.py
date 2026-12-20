@@ -130,8 +130,12 @@ def extract_domains(text, src_type):
                 if m:
                     dom = m.group(1)
                 else:
+                    # 通配域名行 *.example.com（OISD domainswild 等）
+                    # 语义等价于 ||example.com^（匹配域名本身及所有子域）
+                    if body.startswith("*."):
+                        dom = body[2:]
                     # 纯域名行（filter 源常见）
-                    if "." in body and re.match(r"^[A-Za-z0-9.-]+$", body):
+                    elif "." in body and re.match(r"^[A-Za-z0-9.-]+$", body):
                         dom = body
         dom = valid_domain(dom) if dom else None
         if dom:

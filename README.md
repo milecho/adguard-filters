@@ -43,6 +43,8 @@
 | StevenBlack hosts | host | [链接](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) |
 | Pollock hosts | host | [链接](https://someonewhocares.org/hosts/hosts) |
 | blackmatrix7 AdvertisingLite | filter | [链接](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt) |
+| anti-AD for AdGuard | filter | [链接](https://anti-ad.net/adguard.txt) |
+| OISD Big (domainswild) | dns | [链接](https://big.oisd.nl/domainswild) |
 
 完整机器可读清单见 [`sources.json`](sources.json)。
 

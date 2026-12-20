@@ -95,6 +95,18 @@
       "type": "filter",
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt",
       "homepage": "https://github.com/blackmatrix7/ios_rule_script"
+    },
+    {
+      "name": "anti-AD for AdGuard",
+      "type": "filter",
+      "url": "https://anti-ad.net/adguard.txt",
+      "homepage": "https://anti-ad.net/"
+    },
+    {
+      "name": "OISD Big (domainswild)",
+      "type": "dns",
+      "url": "https://big.oisd.nl/domainswild",
+      "homepage": "https://oisd.nl/"
     }
   ]
 }
