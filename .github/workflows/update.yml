@@ -35,8 +35,8 @@ jobs:
             "https://github.com/MetaCubeX/mihomo/releases/download/${MIHOMO_VERSION}/mihomo-linux-amd64-compatible-${MIHOMO_VERSION}.gz"
           gzip -d mihomo.gz
           chmod +x mihomo
-          ./mihomo convert-ruleset domain yaml dist/adguard-clash.yaml dist/adguard.mrs
-          ./mihomo convert-ruleset domain yaml dist/adguard-lite-clash.yaml dist/adguard-lite.mrs
+          ./mihomo convert-ruleset domain yaml dist/adguard.yaml dist/adguard.mrs
+          ./mihomo convert-ruleset domain yaml dist/adguard-lite.yaml dist/adguard-lite.mrs
           rm -f mihomo
           ls -lh dist/*.mrs
 

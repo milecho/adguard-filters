@@ -16,10 +16,10 @@
 
 | 规则 | 说明 | 原始链接 | 加速链接 | yaml | mrs |
 |:-|:-|:-|:-|:-|:-|
-| 完整版 | AdGuard / AdGuard Home / AdGuard DNS，全量域名 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [yaml](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-clash.yaml) | [mrs](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.mrs) |
-| Lite 版 | 仅国内域名，体积更小 | [原始链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [gh-proxy](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [yaml](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite-clash.yaml) | [mrs](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.mrs) |
+| 完整版 | AdGuard / AdGuard Home / AdGuard DNS，全量域名 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [链接](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.yaml) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.mrs) |
+| Lite 版 | 仅国内域名，体积更小 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [链接](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.yaml) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.mrs) |
 
-在 AdGuard 中的添加方式：**设置 → 广告拦截 → 自定义过滤规则 → 添加订阅**，粘贴上方链接即可。Mihomo / Clash.Meta 用户使用 `.mrs` 链接，在 `rule_providers` 中类型选 `http`、格式选 `mrs`。
+在 AdGuard 中的添加方式：**设置 → 广告拦截 → 自定义过滤规则 → 添加订阅**，粘贴上方链接即可。
 
 ## 上游规则源
 

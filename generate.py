@@ -328,11 +328,11 @@ def main():
 
     # Clash/Mihomo rule-set YAML（供工作流转换为 .mrs）
     write_clash_yaml(
-        os.path.join(OUT_DIR, "adguard-clash.yaml"),
+        os.path.join(OUT_DIR, "adguard.yaml"),
         "AdGuard Filters", block_list, source_names,
     )
     write_clash_yaml(
-        os.path.join(OUT_DIR, "adguard-lite-clash.yaml"),
+        os.path.join(OUT_DIR, "adguard-lite.yaml"),
         "AdGuard Filters Lite", block_lite, source_names,
     )
 
