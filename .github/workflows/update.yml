@@ -44,9 +44,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update filters ${{ env.COMMIT_TIME }}"
-          file_pattern: |
-            dist/*.txt
-            dist/*.yaml
-            dist/*.mrs
-            rules/white.txt
-            rules/china.txt
+          file_pattern: dist/*.txt dist/*.yaml dist/*.mrs rules/white.txt rules/china.txt
