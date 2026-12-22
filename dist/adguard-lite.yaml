@@ -1,7 +1,7 @@
 #Title: AdGuard Filters Lite
 #--------------------------------------
-#Total lines: 6372
-#Update time: 2026/12/21 16:49:49 UTC+8
+#Total lines: 6371
+#Update time: 2026/12/22 16:49:57 UTC+8
 #Homepage: https://github.com/milecho/adguard-filters
 #License: https://github.com/milecho/adguard-filters/blob/main/LICENSE
 
@@ -2451,7 +2451,6 @@ payload:
   - 'forms-emea.lenovo.com'
   - 'forms.lenovo.com'
   - 'formysql.com'
-  - 'forspeed.onlinedown.net'
   - 'fotao9.com'
   - 'fourier.alibaba.com'
   - 'fourier.aliexpress.com'
@@ -2465,7 +2464,6 @@ payload:
   - 'fpb1.jsq886.com'
   - 'fpbb.aizhan.com'
   - 'fpbbdx2.bmcx.com'
-  - 'fpbcode.onlinedown.net'
   - 'fqxkj.cn'
   - 'fr.tv.global.mi.com'
   - 'frame.enet.com.cn'
@@ -4250,6 +4248,7 @@ payload:
   - 'onezapp.com'
   - 'online.hnoexpo.com'
   - 'online.sh.cn'
+  - 'onlinedown.net'
   - 'onrt-stsdk.vivo.com.cn'
   - 'onrt-stsdk.vivoglobal.com'
   - 'onzj79fce.com'
