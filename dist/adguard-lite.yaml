@@ -1,7 +1,7 @@
 #Title: AdGuard Filters Lite
 #--------------------------------------
-#Total lines: 6368
-#Update time: 2026/12/24 16:48:03 UTC+8
+#Total lines: 6358
+#Update time: 2026/12/25 16:57:59 UTC+8
 #Homepage: https://github.com/milecho/adguard-filters
 #License: https://github.com/milecho/adguard-filters/blob/main/LICENSE
 
@@ -1350,7 +1350,6 @@ payload:
   - 'b1.baomihua.com'
   - 'b4641y3dw.com'
   - 'badjs.weixinbridge.com'
-  - 'bagletantle.top'
   - 'bai3.gushiwen.org'
   - 'baid1.okooo.com'
   - 'baidu1.cardbaobao.com'
@@ -1840,7 +1839,6 @@ payload:
   - 'countubn.light.soufun.com'
   - 'cp.7y7.com'
   - 'cp.eastmoney.com'
-  - 'cp.oupeng.com'
   - 'cp.qbaobei.com'
   - 'cp2.eastmoney.com'
   - 'cp7iys8fp.com'
@@ -3678,7 +3676,6 @@ payload:
   - 'loggw.alipay.com.cn'
   - 'loggw.alipaydns.com'
   - 'logical-azure-prshdbmj.edgeone.dev'
-  - 'login.paddlewaver.com'
   - 'loginlog.sdo.com'
   - 'logoshejishi.com'
   - 'logrcv.adseyeservice.com'
@@ -3802,7 +3799,6 @@ payload:
   - 'matomo.meldingcloud.com.w.cdngslb.com'
   - 'matomo4397.123245.com'
   - 'matomov5.ltntec.com'
-  - 'max-files.oupeng.com'
   - 'max3d.cc'
   - 'mazarine-ap.com'
   - 'mazu.sec.miui.com'
@@ -3942,6 +3938,7 @@ payload:
   - 'mlkbjce.com'
   - 'mlog.aipai.com'
   - 'mlog.bigda.com'
+  - 'mlog.dianping.com'
   - 'mlog.m1905.cn'
   - 'mlog.wangsu.com'
   - 'mlog.wangsu.com.wswebcdn.com'
@@ -4291,7 +4288,6 @@ payload:
   - 'ota.ptqy.gitv.tv'
   - 'other.v.duowan.com'
   - 'ottl7-l2.pandora.xiaomi.com'
-  - 'oumax.oupeng.com'
   - 'ourl.cn'
   - 'outlookdformocummentorder-dpd1m72zp826.edgeone.dev'
   - 'ouyaoxiazai.com'
@@ -5161,7 +5157,6 @@ payload:
   - 'starfish.pandora.xiaomi.com'
   - 'starkgame.zijieapi.com'
   - 'starry.xiaohongshu.com'
-  - 'startup.oupeng.com'
   - 'stat-58home.58che.com'
   - 'stat-common.youku.com'
   - 'stat-download-ssl.xunlei.com'
@@ -5245,7 +5240,6 @@ payload:
   - 'static.ichehome.com'
   - 'static.map.bdimg.com'
   - 'static.oh100.com'
-  - 'static.paddlewaver.com'
   - 'static.ptqy.gitv.tv'
   - 'static.qiyi.com'
   - 'staticfile.net'
@@ -5568,7 +5562,6 @@ payload:
   - 'track.libii.cn'
   - 'track.msadcenter.rfjq.com'
   - 'track.oasis.magictavern.com'
-  - 'track.paddlewaver.com'
   - 'track.sohu.com'
   - 'track.tom.com'
   - 'track.tomwx.net'
@@ -5664,7 +5657,6 @@ payload:
   - 'tuiguang.meitu.com'
   - 'tumeite.cn'
   - 'turbo-guacamole-dpb52cl90u4w.edgeone.dev'
-  - 'turbo2sdk-push.oupeng.com'
   - 'tutvp.com'
   - 'tuxi.com.cn'
   - 'tv.app.migc.xiaomi.com'
@@ -6162,7 +6154,6 @@ payload:
   - 'xkmwxwy.cn'
   - 'xlmc.sec.miui.com'
   - 'xlog.snssdk.com'
-  - 'xml-v4.paddlewaver.com'
   - 'xmlconf.client.xunlei.com'
   - 'xmlsxar.cn'
   - 'xmpush.xiaomi.com'
@@ -6324,7 +6315,6 @@ payload:
   - 'zengenti.com'
   - 'zenstats.yzhy19.cn'
   - 'zgbmw.com.cn'
-  - 'zggxkj.com.cn'
   - 'zgisp.net'
   - 'zgzxm.weathercn.com'
   - 'zgzxs.weathercn.com'
