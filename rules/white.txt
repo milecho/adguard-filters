@@ -314,3 +314,7 @@ bce.baidu.com
 www.igetget.com
 www.dedao.cn
 dedao.cn
+piccdn.igetget.com
+staticcdn.igetget.com
+cdn2.luojilab.com
+imgcdn.umiwi.com
