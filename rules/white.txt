@@ -317,4 +317,4 @@ dedao.cn
 piccdn.igetget.com
 staticcdn.igetget.com
 cdn2.luojilab.com
-imgcdn.umiwi.com
+umiwi.com
