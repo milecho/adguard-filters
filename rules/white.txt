@@ -311,10 +311,7 @@ dig.bdurl.net
 360.cn
 www.360.cn
 bce.baidu.com
-www.igetget.com
-www.dedao.cn
 dedao.cn
-piccdn.igetget.com
-staticcdn.igetget.com
-cdn2.luojilab.com
+igetget.com
 umiwi.com
+luojilab.com
