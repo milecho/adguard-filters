@@ -3,10 +3,10 @@
 ! Description: 适用于 AdGuard、AdGuard Home、AdGuard DNS 的去广告合并规则（Lite 版仅拦截国内域名），定时更新。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、blackmatrix7 AdvertisingLite、anti-AD for AdGuard、OISD Big (domainswild)。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt
-! Version: 20261225165759
-! Last modified: 2026/12/25 16:57:59
-! Blocked domains: 6358
-! Unblocked domains: 214
+! Version: 20261226155326
+! Last modified: 2026/12/26 15:53:26
+! Blocked domains: 6349
+! Unblocked domains: 215
 !
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
 ||0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -2279,7 +2279,6 @@
 ||enstat.xbext.com^
 ||ent.mobileanjian.com^
 ||ent1.12584.cn^
-||entree.igetget.com^
 ||eoyqzzk.cn^
 ||epaes.com.cn^
 ||epoch-id.cdo.heytapmobi.com^
@@ -3487,10 +3486,6 @@
 ||livemonitor.huan.tv^
 ||livep.l.cp81.ott.cibntv.net^
 ||lives.l.cp81.ott.cibntv.net^
-||livetech.shopee.co.id.txlivecdn.com^
-||livetech.shopee.com.br.tlivecdn.com^
-||livetech.shopee.com.br.txlivecdn.com^
-||livetech.shopee.vn.txlivecdn.com^
 ||livewebbs2.msstatic.com^
 ||livewebbs2pcdn.msstatic.com^
 ||liyelaowu.cn^
@@ -3695,7 +3690,6 @@
 ||logs.chelaile.net.cn^
 ||logs.cnfol.com^
 ||logs.gshopper.com^
-||logs.luojilab.com^
 ||logs.yiworld.com^
 ||logsdk.klingai.com^
 ||logservice-dra.platform.dbankcloud.cn^
@@ -3788,6 +3782,8 @@
 ||market.21cn.com^
 ||market.duowan.com^
 ||marketing.alibaba.com^
+||marketing.net.daraz.lk^
+||marketing.net.daraz.pk^
 ||marketing.xineurope.com^
 ||mat.chasedream.com^
 ||match.p4p.1688.com^
@@ -4116,8 +4112,6 @@
 ||nebula-collector.huawei.com^
 ||neirong.funshion.com^
 ||nejmqianyan.cn^
-||net.daraz.lk^
-||net.daraz.pk^
 ||netease.com^
 ||netstat.yunnan.cn^
 ||networkbench.com^
@@ -4417,7 +4411,6 @@
 ||pic.fengniao.com^
 ||pic.jdbbs.com^
 ||picanalysis.vivo.com.cn^
-||piccdn.igetget.com^
 ||pics.xgo-img.com.cn^
 ||picture.duokan.com^
 ||pig.pupuapi.com^
@@ -4914,7 +4907,6 @@
 ||sec-cdn.static.xiaomi.net^
 ||securemetrics-cn.v.aaplimg.com^
 ||securemetrics.apple.com.cn^
-||seeder.igetget.com^
 ||sellfox.com^
 ||senbiaojita.com^
 ||senlog.cmpassport.com^
@@ -5105,7 +5097,6 @@
 ||soa-vip-ssl.xunlei.com^
 ||soagw.pw.xunlei.com^
 ||soarpower.com^
-||sober.hely.tech^
 ||social-touch.com^
 ||soft.jiegeng.com^
 ||soft.wsyhn.com^
@@ -5725,6 +5716,7 @@
 ||ulog-hb1az4.v4.gifshow.com^
 ||ulog-sdk-js.gifshow.com^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulog.gifshow.com^
 ||ulog.ksapisrv.com^
 ||ulog.v6.gifshow.com^
@@ -5750,7 +5742,6 @@
 ||umeng.com^
 ||umessage-online-zb.uc.cn^
 ||umid.orion.meizu.com^
-||umiwi.com^
 ||umlazada.alibaba.com^
 ||umm6.cn^
 ||ums-rum-cn.heytapimage.com^
@@ -6565,6 +6556,7 @@
 @@||tube.e.kuaishou.com^
 @@||typhoon.zjwater.gov.cn^
 @@||uiadmin.net^
+@@||umiwi.com^
 @@||upaiyun.com^
 @@||vaserviece.10jqka.com.cn^
 @@||video.weibocdn.com^

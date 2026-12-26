@@ -1,7 +1,7 @@
 #Title: AdGuard Filters Lite
 #--------------------------------------
-#Total lines: 6358
-#Update time: 2026/12/25 16:57:59 UTC+8
+#Total lines: 6349
+#Update time: 2026/12/26 15:53:27 UTC+8
 #Homepage: https://github.com/milecho/adguard-filters
 #License: https://github.com/milecho/adguard-filters/blob/main/LICENSE
 
@@ -2277,7 +2277,6 @@ payload:
   - 'enstat.xbext.com'
   - 'ent.mobileanjian.com'
   - 'ent1.12584.cn'
-  - 'entree.igetget.com'
   - 'eoyqzzk.cn'
   - 'epaes.com.cn'
   - 'epoch-id.cdo.heytapmobi.com'
@@ -3485,10 +3484,6 @@ payload:
   - 'livemonitor.huan.tv'
   - 'livep.l.cp81.ott.cibntv.net'
   - 'lives.l.cp81.ott.cibntv.net'
-  - 'livetech.shopee.co.id.txlivecdn.com'
-  - 'livetech.shopee.com.br.tlivecdn.com'
-  - 'livetech.shopee.com.br.txlivecdn.com'
-  - 'livetech.shopee.vn.txlivecdn.com'
   - 'livewebbs2.msstatic.com'
   - 'livewebbs2pcdn.msstatic.com'
   - 'liyelaowu.cn'
@@ -3693,7 +3688,6 @@ payload:
   - 'logs.chelaile.net.cn'
   - 'logs.cnfol.com'
   - 'logs.gshopper.com'
-  - 'logs.luojilab.com'
   - 'logs.yiworld.com'
   - 'logsdk.klingai.com'
   - 'logservice-dra.platform.dbankcloud.cn'
@@ -3786,6 +3780,8 @@ payload:
   - 'market.21cn.com'
   - 'market.duowan.com'
   - 'marketing.alibaba.com'
+  - 'marketing.net.daraz.lk'
+  - 'marketing.net.daraz.pk'
   - 'marketing.xineurope.com'
   - 'mat.chasedream.com'
   - 'match.p4p.1688.com'
@@ -4114,8 +4110,6 @@ payload:
   - 'nebula-collector.huawei.com'
   - 'neirong.funshion.com'
   - 'nejmqianyan.cn'
-  - 'net.daraz.lk'
-  - 'net.daraz.pk'
   - 'netease.com'
   - 'netstat.yunnan.cn'
   - 'networkbench.com'
@@ -4415,7 +4409,6 @@ payload:
   - 'pic.fengniao.com'
   - 'pic.jdbbs.com'
   - 'picanalysis.vivo.com.cn'
-  - 'piccdn.igetget.com'
   - 'pics.xgo-img.com.cn'
   - 'picture.duokan.com'
   - 'pig.pupuapi.com'
@@ -4912,7 +4905,6 @@ payload:
   - 'sec-cdn.static.xiaomi.net'
   - 'securemetrics-cn.v.aaplimg.com'
   - 'securemetrics.apple.com.cn'
-  - 'seeder.igetget.com'
   - 'sellfox.com'
   - 'senbiaojita.com'
   - 'senlog.cmpassport.com'
@@ -5103,7 +5095,6 @@ payload:
   - 'soa-vip-ssl.xunlei.com'
   - 'soagw.pw.xunlei.com'
   - 'soarpower.com'
-  - 'sober.hely.tech'
   - 'social-touch.com'
   - 'soft.jiegeng.com'
   - 'soft.wsyhn.com'
@@ -5723,6 +5714,7 @@ payload:
   - 'ulog-hb1az4.v4.gifshow.com'
   - 'ulog-sdk-js.gifshow.com'
   - 'ulog-sdk.gifshow.com'
+  - 'ulog-sdk.ksapisrv.com'
   - 'ulog.gifshow.com'
   - 'ulog.ksapisrv.com'
   - 'ulog.v6.gifshow.com'
@@ -5748,7 +5740,6 @@ payload:
   - 'umeng.com'
   - 'umessage-online-zb.uc.cn'
   - 'umid.orion.meizu.com'
-  - 'umiwi.com'
   - 'umlazada.alibaba.com'
   - 'umm6.cn'
   - 'ums-rum-cn.heytapimage.com'
