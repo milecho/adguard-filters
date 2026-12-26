@@ -309,7 +309,6 @@ api.shayujizhang.com
 dig.bdurl.net
 # https://github.com/217heidai/adblockfilters/issues/3
 360.cn
-www.360.cn
 bce.baidu.com
 dedao.cn
 igetget.com
