@@ -1,0 +1,76 @@
+{
+  "build_version": "20261228090938",
+  "output_hash": "ada6d83921b616edf7ca6202ac92e2bc1ad6eeb2124a485fd8ce6e325be71b3a",
+  "sources": {
+    "AWAvenue Ads Only": {
+      "last_changed": "2026-12-27",
+      "lines": 682,
+      "sha256": "981ab9495862f6ac5e5661df51489f413f6c195c560ce696e044079f53f305b0"
+    },
+    "AWAvenue Ads Rule": {
+      "last_changed": "2026-12-27",
+      "lines": 1011,
+      "sha256": "71d54c48fa247c54bf187ff1ed3c947194aac01d9bef22888d33eeb5459ebacc"
+    },
+    "AdGuard Chinese filter": {
+      "last_changed": "2026-12-28",
+      "lines": 21825,
+      "sha256": "d9b52ad9ed7f23ab4d385f6a03021bfdd0d0827c58272d4d695e7786f4dcdcb7"
+    },
+    "AdGuard DNS filter": {
+      "last_changed": "2026-12-28",
+      "lines": 211312,
+      "sha256": "ddd1544b8280f94504372970b73312728f6039ccfcd525ffb2124ce2bc497d40"
+    },
+    "AdRules DNS List": {
+      "last_changed": "2026-12-28",
+      "lines": 231384,
+      "sha256": "c4aed53a46ff90915865c93d3f232ee70c040957e5dde9056b6ee2a134a93b99"
+    },
+    "DNS-Blocklists PRO mini": {
+      "last_changed": "2026-12-28",
+      "lines": 122189,
+      "sha256": "978cef02dc015a3bd49e256b2fd04b50376fb2d68da77e750cded2f5430621a1"
+    },
+    "EasyList China": {
+      "last_changed": "2026-12-28",
+      "lines": 17685,
+      "sha256": "11dd761a5e0ac30ac313a7955c46d9c662187ff265c20d03bf77a2c8cb4483b1"
+    },
+    "OISD Basic": {
+      "last_changed": "2026-12-28",
+      "lines": 70229,
+      "sha256": "f65ec4b797de5fee78772f814f71419e3f14381705d19615faf71dcdcb8783db"
+    },
+    "OISD Big (domainswild)": {
+      "last_changed": "2026-12-28",
+      "lines": 219005,
+      "sha256": "b4f7480a52683b38c2172cc7b2abf56e3f43f71cc82a3ab0856968e6f537f524"
+    },
+    "Pollock hosts": {
+      "last_changed": "2026-12-27",
+      "lines": 13446,
+      "sha256": "1461fd000984774e6aa6e094600982f26897d62991e0dfec9ab0a43a53ca038d"
+    },
+    "StevenBlack hosts": {
+      "last_changed": "2026-12-27",
+      "lines": 92884,
+      "sha256": "12cb67399844e296c5b9b73ce7e139131f248d887a4909e296b6098ab9e03dd5"
+    },
+    "anti-AD for AdGuard Home": {
+      "last_changed": "2026-12-27",
+      "lines": 99303,
+      "sha256": "5211cbf08a0ac17a0850511700d79f63efc89e446783397606b2e11456d3444b"
+    },
+    "blackmatrix7 AdvertisingLite": {
+      "last_changed": "2026-12-27",
+      "lines": 37699,
+      "sha256": "793c3efa101a2ed01a1268a6358b9cbce8df806f3fa506f01281cc82a1c479d6"
+    },
+    "jiekouAD": {
+      "last_changed": "2026-12-27",
+      "lines": 5943,
+      "sha256": "0a06bf574a89372abf1a6366e6cee947fd1e5833537bfcd3d94b4e5a686badb6"
+    }
+  }
+}

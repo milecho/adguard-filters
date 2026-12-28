@@ -1,0 +1,38 @@
+# 禁止整域拦截的保护名单（仅拦截精确子域，不允许 ||主域^ 一网打尽）
+# 分为「公共基础设施」与「常用大厂主域」两类；本文件只禁止主域整域拦截，不新增放行
+
+# 公共基础设施：云存储 / CDN / 共享托管平台
+aliyuncs.com
+azurewebsites.net
+000webhostapp.com
+cloudfront.net
+github.io
+pages.dev
+vercel.app
+netlify.app
+firebaseapp.com
+herokuapp.com
+myqcloud.com
+tencent-cloud.net
+googleapis.com
+gstatic.com
+cloudflare.com
+jsdelivr.net
+
+# 常用大厂主域：企业邮箱、登录、支付、小程序等业务常与子域共用主域
+163.com
+126.net
+yeah.net
+sina.com.cn
+sohu.com
+qq.com
+tencent.com
+mi.com
+xiaomi.com
+baidu.com
+alibaba.com
+taobao.com
+jd.com
+microsoft.com
+microsoftonline.com
+office.com

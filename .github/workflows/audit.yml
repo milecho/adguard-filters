@@ -1,0 +1,32 @@
+name: Weekly Dead-Domain Audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 北京时间每周日 11:30（UTC 03:30，错开每日 10:10 的规则更新）
+    - cron: 30 3 * * 0
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sample dead domains
+        run: python scripts/check_dead_domains.py --sample 2000 --workers 48 --timeout 2.0
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: dead-domains-report
+          path: reports/dead-domains-*.txt
+          retention-days: 30

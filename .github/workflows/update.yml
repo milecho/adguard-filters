@@ -1,0 +1,65 @@
+name: Update Filters
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 北京时间每天 10:10（GitHub schedule 按 UTC 解析，对应 UTC 02:10）
+    - cron: 10 2 * * *
+
+env:
+  TZ: Asia/Shanghai
+  MIHOMO_VERSION: v1.19.35
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate filters
+        run: |
+          python generate.py
+          echo "COMMIT_TIME=$(date -u +%Y%m%d%H%M)" >> $GITHUB_ENV
+
+      - name: Convert rule-set YAML to .mrs
+        if: env.SKIP_PUBLISH != '1'
+        run: |
+          curl -fsSL --retry 3 -o mihomo.gz \
+            "https://github.com/MetaCubeX/mihomo/releases/download/${MIHOMO_VERSION}/mihomo-linux-amd64-compatible-${MIHOMO_VERSION}.gz"
+          gzip -d mihomo.gz
+          chmod +x mihomo
+          for name in adguard adguard-lite adguard-baseline adguard-aggressive adguard-ads-only; do
+            ./mihomo convert-ruleset domain yaml "dist/${name}.yaml" "dist/${name}.mrs"
+          done
+          rm -f mihomo
+          ls -lh dist/*.mrs
+
+      - name: Commit changes
+        if: env.SKIP_PUBLISH != '1'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update filters ${{ env.COMMIT_TIME }}"
+          file_pattern: dist/*.txt dist/*.yaml dist/*.mrs rules/white.txt rules/china.txt rules/china-custom.txt rules/infra.txt rules/source_manifest.json
+
+      - name: Package release assets
+        if: env.SKIP_PUBLISH != '1'
+        run: |
+          tar -czf dist-assets.tar.gz dist/*.txt dist/*.yaml dist/*.mrs
+          ls -lh dist-assets.tar.gz
+
+      - name: Publish release assets
+        if: env.SKIP_PUBLISH != '1'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: filters-${{ env.BUILD_VERSION }}
+          name: Filters ${{ env.BUILD_VERSION }}
+          files: dist-assets.tar.gz

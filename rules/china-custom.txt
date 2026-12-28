@@ -1,0 +1,6 @@
+# 本地补充的国内域名：加载时与 rules/china.txt（上游自动快照）取并集
+# 每次构建自动更新 china.txt 不会覆盖本文件
+dedao.cn
+igetget.com
+luojilab.com
+youlianfuwu.com

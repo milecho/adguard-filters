@@ -1,0 +1,135 @@
+{
+  "tiers": {
+    "baseline": {
+      "title": "通用基线",
+      "description": "默认启用的低误报域名集：官方合成表 + 低误报通用列表，另叠加公共基础设施保护名单与核心业务白名单",
+      "sources": [
+        {
+          "name": "AdGuard DNS filter",
+          "type": "dns",
+          "nature": "mixed",
+          "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+          "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter"
+        },
+        {
+          "name": "OISD Basic",
+          "type": "dns",
+          "nature": "mixed",
+          "url": "https://abp.oisd.nl/basic/",
+          "homepage": "https://oisd.nl/"
+        },
+        {
+          "name": "AWAvenue Ads Rule",
+          "type": "dns",
+          "nature": "mixed",
+          "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
+          "homepage": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule"
+        },
+        {
+          "name": "anti-AD for AdGuard Home",
+          "type": "filter",
+          "nature": "ads",
+          "url": "https://anti-ad.net/easylist.txt",
+          "homepage": "https://anti-ad.net/"
+        }
+      ]
+    },
+    "domestic": {
+      "title": "国内侧补充",
+      "description": "面向中文网站与国内 App 广告生态的规则源，与通用基线合并构成完整版",
+      "sources": [
+        {
+          "name": "AdGuard Chinese filter",
+          "type": "filter",
+          "nature": "mixed",
+          "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
+          "homepage": "https://github.com/AdguardTeam/FiltersRegistry"
+        },
+        {
+          "name": "EasyList China",
+          "type": "filter",
+          "nature": "mixed",
+          "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
+          "homepage": "https://easylist.adblockplus.org/"
+        },
+        {
+          "name": "jiekouAD",
+          "type": "filter",
+          "nature": "mixed",
+          "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
+          "homepage": "https://github.com/damengzhu/banad"
+        },
+        {
+          "name": "AdRules DNS List",
+          "type": "dns",
+          "nature": "mixed",
+          "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
+          "homepage": "https://github.com/Cats-Team/AdRules"
+        },
+        {
+          "name": "blackmatrix7 AdvertisingLite",
+          "type": "filter",
+          "nature": "mixed",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt",
+          "homepage": "https://github.com/blackmatrix7/ios_rule_script"
+        }
+      ]
+    },
+    "optional": {
+      "title": "激进补充",
+      "description": "上游分档中的激进列表，独立订阅、按需启用；与通用基线叠加构成更强拦截，误报需自行处理",
+      "sources": [
+        {
+          "name": "OISD Big (domainswild)",
+          "type": "dns",
+          "nature": "mixed-aggressive",
+          "url": "https://big.oisd.nl/domainswild",
+          "homepage": "https://oisd.nl/"
+        },
+        {
+          "name": "DNS-Blocklists PRO mini",
+          "type": "dns",
+          "nature": "mixed-aggressive",
+          "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
+          "homepage": "https://github.com/hagezi/dns-blocklists"
+        },
+        {
+          "name": "StevenBlack hosts",
+          "type": "host",
+          "nature": "mixed-aggressive",
+          "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+          "homepage": "https://github.com/StevenBlack/hosts"
+        },
+        {
+          "name": "Pollock hosts",
+          "type": "host",
+          "nature": "mixed-aggressive",
+          "url": "https://someonewhocares.org/hosts/hosts",
+          "homepage": "https://someonewhocares.org/hosts/"
+        }
+      ]
+    }
+  },
+  "category_sources": {
+    "ads_only": {
+      "title": "纯广告（按性质分档）",
+      "description": "仅含广告类别的上游变体，不含隐私/遥测与不受欢迎（更新、推送、P2P）类别；不参与四档合并",
+      "sources": [
+        {
+          "name": "AWAvenue Ads Only",
+          "type": "dns",
+          "nature": "ads",
+          "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt",
+          "homepage": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule"
+        },
+        {
+          "name": "anti-AD for AdGuard Home",
+          "type": "filter",
+          "nature": "ads",
+          "url": "https://anti-ad.net/easylist.txt",
+          "homepage": "https://anti-ad.net/"
+        }
+      ]
+    }
+  }
+}
