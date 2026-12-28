@@ -3,8 +3,8 @@
 ! Description: 仅广告规则（不含隐私/遥测/不受欢迎类别），含保护名单与 $important 白名单。规则源：AWAvenue Ads Only、anti-AD for AdGuard Home。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-ads-only.txt
-! Version: 20261228090938
-! Last modified: 2026/12/28 09:09:38
+! Version: 20261228121515
+! Last modified: 2026/12/28 12:15:15
 ! Blocked domains: 99062
 ! Unblocked domains: 292
 ! Local whitelist: @@||domain^$important

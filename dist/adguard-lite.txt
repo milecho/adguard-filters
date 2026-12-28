@@ -3,9 +3,9 @@
 ! Description: 仅含国内域名的轻量规则，含公共基础设施保护、核心业务白名单与 $important 优先级放行。规则源：AdGuard DNS filter、OISD Basic、AWAvenue Ads Rule、anti-AD for AdGuard Home、AdGuard Chinese filter、EasyList China、jiekouAD、AdRules DNS List、blackmatrix7 AdvertisingLite、OISD Big (domainswild)、DNS-Blocklists PRO mini、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt
-! Version: 20261228090937
-! Last modified: 2026/12/28 09:09:37
-! Blocked domains: 6864
+! Version: 20261228121515
+! Last modified: 2026/12/28 12:15:15
+! Blocked domains: 6865
 ! Unblocked domains: 149
 ! Local whitelist: @@||domain^$important
 !
@@ -4825,6 +4825,7 @@
 ||playlog.youku.com^
 ||playstats.v.duowan.com^
 ||pleasecloud.oss-ap-southeast-7.aliyuncs.com^
+||pleasephone.oss-ap-northeast-1.aliyuncs.com^
 ||ploy.baofeng.net^
 ||plugin-check.egret.com^
 ||pmensrl.cn^
