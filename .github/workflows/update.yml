@@ -63,3 +63,21 @@ jobs:
           tag_name: filters-${{ env.BUILD_VERSION }}
           name: Filters ${{ env.BUILD_VERSION }}
           files: dist-assets.tar.gz
+
+      - name: Keep only the latest release
+        if: env.SKIP_PUBLISH != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          KEEP_TAG: filters-${{ env.BUILD_VERSION }}
+        run: |
+          if [ -z "$KEEP_TAG" ]; then
+            echo "KEEP_TAG is empty, skip cleanup"
+            exit 1
+          fi
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 100 --json tagName -q '.[].tagName' |
+          while IFS= read -r tag; do
+            if [ -n "$tag" ] && [ "$tag" != "$KEEP_TAG" ]; then
+              echo "Deleting old release: $tag"
+              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+            fi
+          done
