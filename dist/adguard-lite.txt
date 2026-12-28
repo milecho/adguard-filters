@@ -3,9 +3,9 @@
 ! Description: 仅含国内域名的轻量规则，含公共基础设施保护、核心业务白名单与 $important 优先级放行。规则源：AdGuard DNS filter、OISD Basic、AWAvenue Ads Rule、anti-AD for AdGuard Home、AdGuard Chinese filter、EasyList China、jiekouAD、AdRules DNS List、blackmatrix7 AdvertisingLite、OISD Big (domainswild)、DNS-Blocklists PRO mini、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/milecho/adguard-filters
 ! Source: https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-lite.txt
-! Version: 20261228121515
-! Last modified: 2026/12/28 12:15:15
-! Blocked domains: 6865
+! Version: 20261228174521
+! Last modified: 2026/12/28 17:45:21
+! Blocked domains: 6875
 ! Unblocked domains: 149
 ! Local whitelist: @@||domain^$important
 !
@@ -68,6 +68,7 @@
 ||123cha.com^
 ||12551-1311572332.cos.ap-shanghai.myqcloud.com^
 ||125jia.cn^
+||126.cn^
 ||129esrd5q5.com^
 ||14198.com^
 ||1500020991.vodplayer.wxamedia.com^
@@ -267,7 +268,6 @@
 ||94ab.com^
 ||961.com^
 ||96382zubo66756.com^
-||977gd0.cn^
 ||97sky.cn^
 ||9800.com^
 ||982688.com^
@@ -539,6 +539,7 @@
 ||ad.weibo.com^
 ||ad.winrar.com.cn^
 ||ad.xhey.top^
+||ad.xiaohongshu.com^
 ||ad.xiaomi.com^
 ||ad.ximalaya.com^
 ||ad.xlgogo.com^
@@ -718,7 +719,6 @@
 ||ads.api.my7v.com^
 ||ads.aplus.pptv.com^
 ||ads.aplusapi.pptv.com^
-||ads.bestads.com^
 ||ads.bestads.com.queniuaa.com^
 ||ads.cdn.951dns.com^
 ||ads.cecb2b.com^
@@ -738,7 +738,6 @@
 ||ads.huawei.com^
 ||ads.icloseli.cn^
 ||ads.inteyun.cn^
-||ads.ishansong.com^
 ||ads.linkedin.cn^
 ||ads.linkedin.com^
 ||ads.manguoguo.com^
@@ -827,7 +826,6 @@
 ||adshow.it168.com^
 ||adshownew.it168.com^
 ||adshows.21cn.com^
-||adsimg.kompas.com.0d0007d9.cdnhwc8.cn^
 ||adsimg.s3.cn-northwest-1.amazonaws.com.cn^
 ||adslot.uc.cn^
 ||adsmart.konka.com^
@@ -990,8 +988,11 @@
 ||allyes.cn^
 ||am.szhome.com^
 ||amap-aos-info-nogw.amap.com^
+||amdc-sibling.alipay.com.cn^
+||amdc-tb.alipay.com.cn^
 ||amdc-thirdparty.alipay.com^
 ||amdc.alipay.com^
+||amdc.alipay.com.cn^
 ||amdc.lazada.com^
 ||amdc.m.youku.com^
 ||amfi.gou.sogou.com^
@@ -1403,6 +1404,7 @@
 ||atom-log.3.cn^
 ||atpanel.com^
 ||attach.66rpg.com^
+||attr-asia.vivoglobal.com^
 ||attribuly.com^
 ||aty.cp45.ott.cibntv.net^
 ||aty.hd.sohu.com^
@@ -1727,7 +1729,6 @@
 ||cdn-ads.oss-cn-shanghai.aliyuncs.com^
 ||cdn-bongdadem-net.cdn.ampproject.org^
 ||cdn-exp-sg-recommend.pt.xiaomi.com^
-||cdn-new-ad.wtzw.com^
 ||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cdn.7nsc.cn^
 ||cdn.danmu.56.com^
@@ -1893,6 +1894,7 @@
 ||cnlink8.com^
 ||cnlr.thepornstar.com^
 ||cnuspider.yuanshen.com^
+||cnxad.com^
 ||cnzz.cn^
 ||cnzz.com^
 ||co-album-api.vivoglobal.com^
@@ -2011,6 +2013,7 @@
 ||cpux.gmud.top^
 ||cr-status.iqiyi.com^
 ||cr.tv.global.mi.com^
+||cradfgt.bond^
 ||crash.163.com^
 ||crash.qiushibaike.com^
 ||crash.rednote.life^
@@ -2137,6 +2140,7 @@
 ||data.ajo-stage.notifications.future.smart.com^
 ||data.ajo-stage.srv.smart.com^
 ||data.bilibili.com^
+||data.biliintl.com^
 ||data.chsmarttv.com^
 ||data.danmu.baofeng.com^
 ||data.dev-notifications.future.smart.com^
@@ -2533,6 +2537,7 @@
 ||euroasia-p.com^
 ||event-log-api-data-platform-data-lake-prod.gryphline.com^
 ||event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com^
+||event.anycubic.com^
 ||event.bblmw.com^
 ||event.csdn.net^
 ||event.stat.wedobest.com.cn^
@@ -2565,7 +2570,6 @@
 ||events-drru.op.hicloud.com^
 ||events.baicizhan.com^
 ||events.data.msn.cn^
-||events.op.hicloud.com^
 ||events.pingan.com^
 ||eventv1.leidong.rayenergytech.com^
 ||evzxcry.bond^
@@ -2625,6 +2629,7 @@
 ||feedbackstorage.blob.core.chinacloudapi.cn^
 ||feedbackws.fe.apple-dns.cn^
 ||feet-clasp.shop^
+||feishu-app.com.cn^
 ||feitian001.com^
 ||fengkongcloud.com^
 ||fengshuijia.com.cn^
@@ -3327,6 +3332,7 @@
 ||imp.xgo.com.cn^
 ||imp.zol.com.cn^
 ||impdsp.meituan.com^
+||impression.update.netease.com^
 ||impservice-test.dictapp.youdao.com^
 ||impservice.chnl.youdao.com^
 ||impservice.dict.youdao.com^
@@ -3517,7 +3523,6 @@
 ||jiaoben.ganji.cn^
 ||jiaopei.com^
 ||jiayi1.oss-cn-shanghai.aliyuncs.com^
-||jiayuwl.com^
 ||jieanguoji.com^
 ||jiedaibao.com^
 ||jietu212.oss-cn-hongkong.aliyuncs.com^
@@ -3663,6 +3668,7 @@
 ||knehcrw.cn^
 ||knie8wmsk.com^
 ||knliylh.cn^
+||knlrfijhvch.com^
 ||knockknock.top^
 ||knowsafe.com^
 ||knshe.com^
@@ -4762,7 +4768,6 @@
 ||pdfxd.com^
 ||pdhhmf.cn^
 ||pdns.nudt.edu.cn^
-||penaikaucmu.net^
 ||pengauto.cn^
 ||pengtu.cc^
 ||penxiangge.com^
@@ -5015,7 +5020,6 @@
 ||qpb.sohu.com^
 ||qpb0.sohu.com^
 ||qpb1.sohu.com^
-||qpb1.sohu.com.cname209.yjs-cdn.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
 ||qr.cp31.ott.cibntv.net^
@@ -5090,7 +5094,6 @@
 ||report-oversea2.agora.io^
 ||report-us.agora.io^
 ||report-us2.agora.io^
-||report.dxunion.cn^
 ||report.iciba.com^
 ||report.meeting.tencent.com^
 ||report.meituan.com^
@@ -5126,6 +5129,7 @@
 ||rising.cn^
 ||riskpoc.trip.com^
 ||rkcfmfm97.com^
+||rljjt.cn^
 ||rlri.cn^
 ||rm.sina.com.cn^
 ||rmoeu.mercury.sogou.com^
@@ -5323,7 +5327,6 @@
 ||sdkconfig.xiaomi.com^
 ||sdklog.uu.cc^
 ||sdkoptedge.chinanetcenter.com^
-||sdkserver-dra.op.hicloud.com^
 ||sdn.kugou.com^
 ||sdzhongke.cn^
 ||se.tv.global.mi.com^
@@ -5524,7 +5527,6 @@
 ||smetrics.rolex.cn^
 ||smetrics.samsung.com.cn^
 ||smetrics.sandbox.ford.com^
-||smetrics.schindler.cn^
 ||smetrics.solidigmtech.com.cn^
 ||smetrics.solidigmtechnology.cn^
 ||smetrics.tiffany.cn^
@@ -5579,9 +5581,9 @@
 ||ssl--vg03-met-vgwort-de.cdn.ampproject.org^
 ||ssl-google-analytics.l.google.com^
 ||ssp-partner.alibaba.com^
-||ssp.1nmob.com^
 ||ssp.21ic.com^
 ||ssp.4hw.com.cn^
+||ssp.iytcdn.com^
 ||ssp.kdnet.net^
 ||ssp.xiaomi.com^
 ||sssvd.china.com^
@@ -5691,7 +5693,6 @@
 ||static.oh100.com^
 ||static.ptqy.gitv.tv^
 ||static.qiyi.com^
-||static.zongheng.com^
 ||staticfile.net^
 ||staticfile.org^
 ||statichf.shihuocdn.cn^
@@ -6009,6 +6010,7 @@
 ||trace.free-reels.com^
 ||trace.m1905.cn^
 ||trace.mjyx.com^
+||trace.mydramawave.com^
 ||trace.seeyouyima.com^
 ||trace.zhiyan.tencent-cloud.net^
 ||tracelog-debug.qquanquan.com^
@@ -6062,6 +6064,7 @@
 ||tracking.mcdonalds.com.cn^
 ||tracking.miui.com^
 ||tracking.nesox.com^
+||tracking.ssab.cn^
 ||tracking.t.mercedes-benz.com.cn^
 ||tracking.tdk.cn^
 ||tracking3.lenovo.com^
@@ -6089,10 +6092,12 @@
 ||trk.irco.com.cn^
 ||trk.miltonroy.com.cn^
 ||trk.thomas-pump.cn^
+||truly0-corrupti55.cfd^
 ||truly0-sit7.cfd^
 ||truly1-excepturi91.cfd^
 ||truly1-quam7.cfd^
 ||truly2-est68.cfd^
+||truly2-impedit23.cfd^
 ||truly3-enim14.cfd^
 ||truly3-tempore86.cfd^
 ||truly4-aut93.cfd^
@@ -6101,6 +6106,7 @@
 ||truly5-nulla49.cfd^
 ||truly5-praesentium82.cfd^
 ||truly5-voluptates46.cfd^
+||truly6-natus22.cfd^
 ||truly6-sequi12.cfd^
 ||truly7-perferendis75.cfd^
 ||truly8-ad24.cfd^
@@ -6111,12 +6117,15 @@
 ||truly9-id80.cfd^
 ||truly9-sit18.cfd^
 ||truly9-ut41.cfd^
+||truly9-veritatis44.cfd^
 ||trustutn.org^
 ||trxznvd.bond^
 ||ts166.net^
 ||tsearch.snssdk.com^
+||tstatic.66mobi.com^
 ||tt123.eastday.com^
 ||tt321.eastday.com^
+||ttdbh.com^
 ||tuhzjrr.cn^
 ||tui.weibo.com^
 ||tuia.cn^
@@ -6861,6 +6870,7 @@
 ||zukddms.cn^
 ||zuowen.hydcd.com^
 ||zvoeanf.bond^
+||zvstrfk.bond^
 ||zwlpdo.cn^
 ||zx.docin.com^
 ||zxcs.ggwan.com^
