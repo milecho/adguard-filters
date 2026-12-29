@@ -8,9 +8,8 @@
 
 1. 定时从上游规则源获取更新，合并、去重、父子域名折叠，并自动更新国内域名清单（`rules/china.txt`，本地补充见 `rules/china-custom.txt`）。
 2. 按类别分层：**通用基线**（默认启用，低误报）、**激进补充**（按需与基线叠加）、**Lite 版**（仅国内域名）、**纯广告**（仅广告、不含隐私与不受欢迎类别）、**完整版**（全量）。公共基础设施与常用大厂主域禁止整域拦截，仅允许精确子域拦截，避免误伤企业邮箱、云存储与小程序。
-3. 规则语义处理：跳过 `$third-party` 等 AdGuard Home DNS 层不支持的限定选项；应用上游 `$badfilter` 撤销语义；本地白名单以 `@@||domain^$important` 输出，防止被其他订阅的 `$important` 规则压过；宽泛的二级主域整域放行以 `$denyallow` 收窄，避免连带放行追踪域名。
-4. 分类说明：成人内容与恶意/钓鱼建议使用 AdGuard Home 内置的「使用 AdGuard【家长控制】服务」「使用 AdGuard【浏览安全】网页服务」「强制安全搜索」，不混入广告合并表；浏览器元素隐藏与第一方广告规则请交给浏览器扩展处理。
-5. 每 24 小时自动更新一次，产物提交到 `dist/` 目录；内容无变化时跳过提交，并同步发布压缩资产到 Releases。源哈希与停更巡检、变更摘要见每次构建日志；`scripts/check_dead_domains.py` 每周对失效域名做国内外多 DNS 交叉抽检，仅出报告、不自动删除规则。
+3. 分类说明：成人内容与恶意/钓鱼建议使用 AdGuard Home 内置的「使用 AdGuard【家长控制】服务」「使用 AdGuard【浏览安全】网页服务」「强制安全搜索」，不混入广告合并表；浏览器元素隐藏与第一方广告规则请交给浏览器扩展处理。
+4. 每 24 小时自动更新一次，产物提交到 `dist/` 目录；内容无变化时跳过提交，并同步发布压缩资产到 Releases。源哈希与停更巡检、变更摘要见每次构建日志；每周对失效域名做国内外多 DNS 交叉抽检，仅出报告、不自动删除规则。
 
 ## 订阅链接
 
@@ -22,7 +21,7 @@
 | 纯广告 | 仅广告类别，不含隐私/遥测与更新推送等不受欢迎类别 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-ads-only.txt) | [链接](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-ads-only.txt) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-ads-only.yaml) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard-ads-only.mrs) |
 | 完整版 | 国内外域名全量，含保护名单与白名单 | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [链接](https://gh-proxy.com/https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.txt) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.yaml) | [链接](https://raw.githubusercontent.com/milecho/adguard-filters/main/dist/adguard.mrs) |
 
-在 AdGuard Home 中的添加方式：**过滤器 → DNS 拦截列表 → 添加订阅**，粘贴上方链接即可。建议只启用「通用基线」；需要更强拦截时再叠加「激进补充」。不同设备需要差异化放行或拦截时，在「设置 → 客户端设置」为设备打标签，再用自定义规则 `$client` / `$ctag` 实现（`.mrs` 格式不支持此类规则）。
+在 AdGuard Home 中的添加方式：**过滤器 → DNS 拦截列表 → 添加订阅**，粘贴上方链接即可。建议只启用「通用基线」；需要更强拦截时再叠加「激进补充」。不同设备需要差异化放行或拦截时，在「设置 → 客户端设置」为设备打标签，再用自定义规则 `$client` / `$ctag` 实现。
 
 ## 上游规则源
 
