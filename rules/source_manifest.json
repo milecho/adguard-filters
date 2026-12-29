@@ -1,51 +1,51 @@
 {
-  "build_version": "20261228174522",
-  "output_hash": "753c892d4240cc40806be8903b4f0126196e24a49a1cb48f9a9cab5be5ce22f7",
+  "build_version": "20261229172920",
+  "output_hash": "ab18fabffbd7a379088b6a7b6d6d369e2984104bbf83a1677e015ed8c62d9453",
   "sources": {
     "AWAvenue Ads Only": {
-      "last_changed": "2026-12-27",
-      "lines": 682,
-      "sha256": "981ab9495862f6ac5e5661df51489f413f6c195c560ce696e044079f53f305b0"
+      "last_changed": "2026-12-29",
+      "lines": 696,
+      "sha256": "e33c67835592b6d1c84da8aca6fabeb50d8c1b7fc19460153a24832fe130d673"
     },
     "AWAvenue Ads Rule": {
-      "last_changed": "2026-12-27",
-      "lines": 1011,
-      "sha256": "71d54c48fa247c54bf187ff1ed3c947194aac01d9bef22888d33eeb5459ebacc"
+      "last_changed": "2026-12-29",
+      "lines": 1029,
+      "sha256": "1dcdc6138bf7705f76f62767030780ed7e6ebfc2627f0b8c6f284ff90d17df41"
     },
     "AdGuard Chinese filter": {
-      "last_changed": "2026-12-28",
-      "lines": 21827,
-      "sha256": "eabc3f69f900e73b61234f06425864e07c127976344a98f76a4f76a5ca2c5440"
+      "last_changed": "2026-12-29",
+      "lines": 21843,
+      "sha256": "70a329d1f9e133b8281487b7bb0a7298c19e2f06f020f68ce86acce0e91a4d33"
     },
     "AdGuard DNS filter": {
-      "last_changed": "2026-12-28",
-      "lines": 211940,
-      "sha256": "99e2a4654d19052bf56576b7d0079421c0bad509cc1da449808b1cf239bde197"
+      "last_changed": "2026-12-29",
+      "lines": 213893,
+      "sha256": "817bf67a04cf719ac6f2ef3c6570942c2a54547906c8210d88891ce972aa30b9"
     },
     "AdRules DNS List": {
-      "last_changed": "2026-12-28",
-      "lines": 232162,
-      "sha256": "a51cf6c8c0f66abb4781658c3c84079ea1379640088018747877b25b5c56a572"
+      "last_changed": "2026-12-29",
+      "lines": 233935,
+      "sha256": "57724a67203060bf1f412498de302309b46ddad0925fec246a022845c5257867"
     },
     "DNS-Blocklists PRO mini": {
-      "last_changed": "2026-12-28",
-      "lines": 122154,
-      "sha256": "7c052743e184f860bb2e485625b1b5082906594802180bfa24a4dc9ee37af70a"
+      "last_changed": "2026-12-29",
+      "lines": 122350,
+      "sha256": "d032e009a13d4ce3675ce49b7c59019cb4c88da9cc2fa2b98187380327b0248e"
     },
     "EasyList China": {
-      "last_changed": "2026-12-28",
-      "lines": 17687,
-      "sha256": "ab811130950dda23015dad4a31797ece2204cc121711b2798097e14cc1c84f3c"
+      "last_changed": "2026-12-29",
+      "lines": 17701,
+      "sha256": "b01f20932b9a440ea160763ab6c1934405a7550cbf5a53add582447cd114d181"
     },
     "OISD Basic": {
-      "last_changed": "2026-12-28",
-      "lines": 70643,
-      "sha256": "08153cd929a6ca34104e65fcb07b6550f8e3d24f044f64f9c85b6be26a4023c3"
+      "last_changed": "2026-12-29",
+      "lines": 70907,
+      "sha256": "f5efb2374c79fe0ae0a79347a543b987f5e02ce9434dc4e3946234dc3ee5fbdd"
     },
     "OISD Big (domainswild)": {
-      "last_changed": "2026-12-28",
-      "lines": 219386,
-      "sha256": "390002d25eb35d652750a639f86c4f08495402e76e9186f0b5b5c396d5765d61"
+      "last_changed": "2026-12-29",
+      "lines": 219926,
+      "sha256": "a25611c1dc4fa4ca5ec4f53f11c3e2e1589e94fcdabbb858874c311adbc6fd9b"
     },
     "Pollock hosts": {
       "last_changed": "2026-12-27",
@@ -53,14 +53,14 @@
       "sha256": "1461fd000984774e6aa6e094600982f26897d62991e0dfec9ab0a43a53ca038d"
     },
     "StevenBlack hosts": {
-      "last_changed": "2026-12-27",
-      "lines": 92884,
-      "sha256": "12cb67399844e296c5b9b73ce7e139131f248d887a4909e296b6098ab9e03dd5"
+      "last_changed": "2026-12-29",
+      "lines": 92361,
+      "sha256": "799184f7640fe04e00373c5a976641439fb7711342c2779ee4f49d860c9c1b9d"
     },
     "anti-AD for AdGuard Home": {
-      "last_changed": "2026-12-27",
-      "lines": 99303,
-      "sha256": "5211cbf08a0ac17a0850511700d79f63efc89e446783397606b2e11456d3444b"
+      "last_changed": "2026-12-29",
+      "lines": 101103,
+      "sha256": "117772796063adc2c7d1a310d871965bbbeba92abb6cc3c02f219698b585842a"
     },
     "blackmatrix7 AdvertisingLite": {
       "last_changed": "2026-12-27",
