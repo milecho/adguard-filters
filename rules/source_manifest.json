@@ -1,6 +1,6 @@
 {
-  "build_version": "20270101174324",
-  "output_hash": "e235929cefa3a795b47c4431ed7cbd991264e4d8ce8b72ae7bb2b42baccf418d",
+  "build_version": "20270102170500",
+  "output_hash": "822d854551f4e7d8e043199455a29809449d8dde8155e75ebc5dfe4064bd591b",
   "sources": {
     "AWAvenue Ads Only": {
       "last_changed": "2026-12-31",
@@ -13,44 +13,44 @@
       "sha256": "bc1fc66f9eedd31f008726b245994ea6d93257eb73788742c8839622baee399a"
     },
     "AdGuard Chinese filter": {
-      "last_changed": "2027-01-01",
+      "last_changed": "2027-01-02",
       "lines": 21881,
-      "sha256": "4f684b41fc9a5a6564fc60e4b074755e05e514b82a09225b91ed099f1d50f017"
+      "sha256": "0baccc9b3930864429a3a0f2b06756c7300d4c26f9f69138009eda8b3ed4cdf1"
     },
     "AdGuard DNS filter": {
-      "last_changed": "2027-01-01",
-      "lines": 215110,
-      "sha256": "a933c0b6a612ac283456a969e1d31a944acc4816b03df90b7ab738ec3d73927e"
+      "last_changed": "2027-01-02",
+      "lines": 215483,
+      "sha256": "9f3820653f8e096a706ffa912c914fdb9308e473831412e6bbfaa4ef086b8edd"
     },
     "AdRules DNS List": {
-      "last_changed": "2027-01-01",
-      "lines": 234607,
-      "sha256": "3ff7b34855400a5703d10a936305c91faeca85a03a3760dc67f00720ff1789db"
+      "last_changed": "2027-01-02",
+      "lines": 234963,
+      "sha256": "5d9183c067a8fe304b6484f9ba12dbbd0754b92168e21d696d34f6ee548cbdcc"
     },
     "DNS-Blocklists PRO mini": {
-      "last_changed": "2027-01-01",
-      "lines": 123484,
-      "sha256": "7eb45b29e826d4de9122c6e3c4f465e297d480a1400e4ddb2a4bca2463d7c559"
+      "last_changed": "2027-01-02",
+      "lines": 123734,
+      "sha256": "8683c1ffca36d9bb9b7fd037715bbfbd2e18986ad4e1557aebcbe51508f1e1b2"
     },
     "EasyList China": {
-      "last_changed": "2027-01-01",
-      "lines": 17735,
-      "sha256": "6f0e91dafc5119d3629e0e743c285d484ee1ccf98b96c46d4a069f8ee4a8e820"
+      "last_changed": "2027-01-02",
+      "lines": 17736,
+      "sha256": "fac7d5a4a6aa8cd9cd2e44fb6a360500b0307ec03ef5c935b69068ca59bd0ab6"
     },
     "OISD Basic": {
-      "last_changed": "2027-01-01",
-      "lines": 70705,
-      "sha256": "5821c3f07f64412942bf5f1a9eb7779e4f78768a286119a001d6519f22ed2ec5"
+      "last_changed": "2027-01-02",
+      "lines": 70770,
+      "sha256": "db0518149cd0017a419953988171fb961d2ffcb594488f0153669d0a8bc91a98"
     },
     "OISD Big (domainswild)": {
-      "last_changed": "2027-01-01",
-      "lines": 212268,
-      "sha256": "6436a25dae09bc23ac37ad3c56266eebd51ab10152bd3f81b15c43f7f9f66d88"
+      "last_changed": "2027-01-02",
+      "lines": 212521,
+      "sha256": "a6d311231dc690a1cc26580a78a1bd7f6f7867438449254168fb49338de41e24"
     },
     "Pollock hosts": {
-      "last_changed": "2026-12-27",
-      "lines": 13446,
-      "sha256": "1461fd000984774e6aa6e094600982f26897d62991e0dfec9ab0a43a53ca038d"
+      "last_changed": "2027-01-02",
+      "lines": 13447,
+      "sha256": "14454a1ba059fbf6e49474ec88e9a7126df4bcafbe88f619fee92972848b0c35"
     },
     "StevenBlack hosts": {
       "last_changed": "2027-01-01",
@@ -58,9 +58,9 @@
       "sha256": "dd31f90d261c1027c716c984d0f40bf7c9ee62502ef76309249daab8660bd928"
     },
     "anti-AD for AdGuard Home": {
-      "last_changed": "2027-01-01",
-      "lines": 102519,
-      "sha256": "a1730d4e2d02e5c5348592956730d4e88ac28a0328e30304b8461870703d67cc"
+      "last_changed": "2027-01-02",
+      "lines": 102819,
+      "sha256": "ccd2be38100ece5eb601ea4c0468827487fc826db08e47f649a7f3eaef987655"
     },
     "blackmatrix7 AdvertisingLite": {
       "last_changed": "2026-12-27",
